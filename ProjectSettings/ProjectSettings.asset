@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 27
+  productGUID: 9123456789abcdef0123456789abcdef
+  AndroidProfiler: 0
+  defaultScreenOrientation: 4
+  targetDevice: 2
+  useOnDemandResources: 0
+  companyName: maniraja7806-afk
+  productName: TN Truck Simulator - Roads of Tamil Nadu
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 720
+  defaultIsNativeResolution: 1
+  fullscreenMode: 1
+  runInBackground: 1
+  captureSingleScreen: 0
+  displayResolutionDialog: 0
+  usePlayerLog: 1
+  resizableWindow: 1
+  bundleVersion: 0.1.0
+  enableFrameTimingStats: 0
+  scriptingBackend:
+    Standalone: 0
+  activeInputHandler: 2
+  apiCompatibilityLevel:
+    Standalone: 2
+  m_D3D11FullscreenMode: 0
+  m_VulkanNumSwapchainBuffers: 3
+  colorSpace: 1
+  activeColorGamut: 0
+  m_UseHDRDisplay: 0
+  m_AutoGraphicsAPI: 1
+  m_CustomRenderPipeline: {fileID: 0}
